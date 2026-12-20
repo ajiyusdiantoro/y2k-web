@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Y2K CAM — Retro Digital Photobooth</title>
+    
+    <!-- Google Fonts: Tipografi Y2K (Syne untuk Display, Plus Jakarta Sans untuk Body) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <!-- Remix Icon untuk ikon Y2K yang tajam -->
+    <link href="https://jsdelivr.net" rel="stylesheet"/>
+    
+    <!-- File CSS Utama -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER & NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo chrome-text">
+                <i class="ri-camera-lens-fill"></i> Y2K CAM
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                <i class="ri-menu-3-line"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero">Beranda</a>
+                <a href="#layanan">Paket Booth</a>
+                <a href="#keunggulan">Keunggulan</a>
+                <a href="#cta" class="btn-nav">Booking Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge-pastel">✨ EST. 2000s DIGITAL VIBE ✨</span>
+                    <h1 class="hero-title split-title">Abadikan Momen Estetik Gaya Y2K Chrome</h1>
+                    <p class="hero-desc">
+                        Photobooth interaktif dengan filter kamera digicam jadul, bingkai pastel, dan cetak foto instan berkualitas tinggi untuk acara spesialmu.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#cta" class="btn-chrome">Mulai Sesi Foto <i class="ri-sparkling-fill"></i></a>
+                        <a href="#layanan" class="btn-pastel">Lihat Paket</a>
+                    </div>
+                </div>
+
+                <!-- Mockup Visual Kamera/Frame Photobooth -->
+                <div class="hero-visual">
+                    <div class="chrome-window">
+                        <div class="window-bar">
+                            <span class="dot pink"></span>
+                            <span class="dot blue"></span>
+                            <span class="dot lavender"></span>
+                            <span class="window-title">Y2K_CAM_PREVIEW.EXE</span>
+                        </div>
+                        <div class="window-body">
+                            <div class="photo-strip-preview">
+                                <div class="strip-slot">
+                                    <i class="ri-emotion-laugh-line"></i>
+                                    <span>POSE 01 // 2000</span>
+                                </div>
+                                <div class="strip-slot">
+                                    <i class="ri-star-smile-line"></i>
+                                    <span>POSE 02 // FLASH ON</span>
+                                </div>
+                                <div class="strip-slot">
+                                    <i class="ri-heart-3-line"></i>
+                                    <span>POSE 03 // Y2K CAM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SECTION INFORMASI UTAMA / LAYANAN -->
+        <section id="layanan" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge-pastel">PILIHAN BOOTH</span>
+                    <h2 class="section-title split-title">Paket Photobooth Y2K Cam</h2>
+                    <p class="section-subtitle">Pilih konsep foto favoritmu lengkap dengan properti retro dan hasil cetak instan.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <!-- Card 1 -->
+                    <article class="y2k-card motion-card">
+                        <div class="card-icon blue-bg">
+                            <i class="ri-camera-3-line"></i>
+                        </div>
+                        <h3>Digicam Mini Strip</h3>
+                        <p>2 lembar photo strip ukuran klasik dengan efek flash kamera saku tahun 2000-an dan softcopy via QR Code.</p>
+                        <div class="card-footer">
+                            <span class="price">Rp 35.000 / Sesi</span>
+                            <span class="tag">Populer</span>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="y2k-card motion-card">
+                        <div class="card-icon pink-bg">
+                            <i class="ri-macbook-line"></i>
+                        </div>
+                        <h3>Cyber Chrome Wide</h3>
+                        <p>Foto grup sudut lebar (wide-angle) dengan pencahayaan studio pastel dan frame metalik eksklusif.</p>
+                        <div class="card-footer">
+                            <span class="price">Rp 40.000 / Sesi</span>
+                            <span class="tag">Grup</span>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="y2k-card motion-card">
+                        <div class="card-icon lavender-bg">
+                            <i class="ri-disc-line"></i>
+                        </div>
+                        <h3>CD-ROM Event Booth</h3>
+                        <p>Sewa booth lengkap selama 6 jam (customable) untuk acara ulang tahun, kampus, pesta, dan acara lainnya dengan cetak tanpa batas.</p>
+                        <div class="card-footer">
+                            <span class="price">Rp 6.000.000 / Event</span>
+                            <span class="tag">Unlimited</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SECTION TENTANG / KEUNGGULAN -->
+        <section id="keunggulan" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge-pastel">KENAPA Y2K CAM?</span>
+                    <h2 class="section-title split-title">Keunggulan Studio Kami</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-item motion-card">
+                        <i class="ri-flashlight-fill feature-icon"></i>
+                        <h3>Tone Warna Digicam Asli</h3>
+                        <p>Kalibrasi kamera khusus menghasilkan tone kulit cerah, kontras pas, dan nuansa nostalgia Y2K.</p>
+                    </div>
+                    <div class="feature-item motion-card">
+                        <i class="ri-qr-code-line feature-icon"></i>
+                        <h3>Unduh GIF & Foto Instan</h3>
+                        <p>Langsung scan QR Code setelah sesi selesai untuk mengunduh foto resolusi tinggi dan video boomerang.</p>
+                    </div>
+                    <div class="feature-item motion-card">
+                        <i class="ri-glasses-2-line feature-icon"></i>
+                        <h3>Properti Retro Lengkap</h3>
+                        <p>Tersedia kacamata cyber, headphone kabel jadul, dan aksesori pastel yang siap dipakai gratis.</p>
+                    </div>
+                    <div class="feature-item motion-card">
+                        <i class="ri-printer-cloud-line feature-icon"></i>
+                        <h3>Kertas Cetak Tahan Air</h3>
+                        <p>Menggunakan kertas foto thermal laminasi glossy yang anti luntur dan tahan puluhan tahun.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CALL TO ACTION (CTA) -->
+        <section id="cta" class="cta-section">
+            <div class="container">
+                <div class="cta-box motion-card">
+                    <h2 class="cta-title split-title">Siap Tampil Ikonik di Depan Lensa?</h2>
+                    <p>Reservasi jadwal sesi fotomu sekarang dan dapatkan gratis 1 lembar cetak tambahan!</p>
+                    <a href="#footer" class="btn-chrome">Reservasi Slot Sekarang <i class="ri-arrow-right-up-line"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. FOOTER -->
+    <footer id="footer" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo chrome-text"><i class="ri-camera-lens-fill"></i> Y2K CAM</a>
+                <p>Studio photobooth estetik dengan sentuhan nostalgia digital era 2000-an.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <a href="#hero">Beranda</a>
+                <a href="#layanan">Paket Booth</a>
+                <a href="#keunggulan">Keunggulan</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Kontak & Lokasi</h4>
+                <p><i class="ri-map-pin-line"></i> Jl. Kusumanegara No. 20, Kota Yogyakarta</p>
+                <p><i class="ri-instagram-line"></i> @y2kcam.booth</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Y2K CAM Photobooth. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- LIBRARY CDN: Lenis (Smooth Scroll), GSAP + ScrollTrigger, dan Motion -->
+    <script src="https://unpkg.com"></script>
+    <script src="https://cloudflare.com"></script>
+    <script src="https://cloudflare.com"></script>
+    <script src="https://jsdelivr.net"></script>
+    
+    <!-- File JavaScript Utama -->
+    <script src="script.js"></script>
+</body>
+</html>
